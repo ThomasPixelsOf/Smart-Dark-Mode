@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+html,body{margin:0}
+body{width:330px;background:#1c1f26;color:#e8eaf0;font:13px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:14px}
+[hidden]{display:none!important}
+header{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ttl{display:flex;flex-direction:column;min-width:0}
+.ttl strong{font-size:14px}
+#host{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.muted{color:#a9b0bf;font-size:12px;font-weight:400}
+p{margin:8px 0}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#2b303b;border-radius:10px;padding:3px}
+.seg button{border:0;background:none;color:#c8cdd9;font:inherit;padding:7px 4px;border-radius:8px;cursor:pointer}
+.seg button:hover{background:#363d4b}
+.seg button[aria-checked="true"]{background:#4c7dff;color:#fff;font-weight:600}
+.seg button:disabled{opacity:.5;cursor:wait}
+.btn{font:inherit;cursor:pointer;border:0;border-radius:9px;background:#2b303b;color:#e8eaf0;padding:8px 12px;text-align:left}
+.btn:hover:not(:disabled){background:#363d4b}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:#4c7dff;color:#fff;text-align:center}
+.btn.primary:hover{background:#3f6ae0}
+.btn.ghost{background:none;color:#a9b0bf;padding:4px 6px;font-size:12px}
+.btn.ghost:hover:not(:disabled){background:#2b303b;color:#fff}
+.row{display:flex;flex-direction:column;gap:2px;margin:10px 0 4px}
+section{border-top:1px solid #2b303b;margin-top:12px;padding-top:10px}
+h2{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#c8cdd9}
+.sl{display:grid;grid-template-columns:86px 1fr 48px;align-items:center;gap:8px;margin:6px 0}
+.sl output{white-space:nowrap;text-align:right;color:#a9b0bf;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:#4c7dff}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:4px 0 8px;cursor:pointer}
+.chk input{accent-color:#4c7dff;margin-top:2px}
+footer{border-top:1px solid #2b303b;margin-top:12px;padding-top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.link{background:none;border:0;color:#7da2ff;font:inherit;font-size:12px;cursor:pointer;padding:0}
+.link:hover{text-decoration:underline}
+button:focus-visible,input:focus-visible{outline:2px solid #7da2ff;outline-offset:2px}

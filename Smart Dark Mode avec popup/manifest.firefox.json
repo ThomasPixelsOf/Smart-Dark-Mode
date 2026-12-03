@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "name": "Smart Dark Mode",
+  "version": "1.1.0",
+  "description": "Mode sombre non destructif : détecte les pages trop lumineuses, utilise le thème du site s'il existe, sinon un filtre qui ne réécrit aucun style.",
+  "permissions": [
+    "storage",
+    "<all_urls>"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "smart-dark-mode@local"
+    }
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Dark Mode",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Smart Dark Mode</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="28" height="28">
+    <div class="ttl">
+      <strong>Smart Dark Mode</strong>
+      <span id="host" class="muted">…</span>
+    </div>
+  </header>
+
+  <main id="unavailable" hidden>
+    <p id="unavailableMsg"></p>
+    <button id="reload" class="btn primary" hidden>Recharger la page</button>
+  </main>
+
+  <main id="app" hidden>
+    <div class="seg" role="radiogroup" aria-label="Mode pour ce site">
+      <button role="radio" data-mode="off">Désactivé</button>
+      <button role="radio" data-mode="filter">Filtre</button>
+      <button role="radio" data-mode="native">Thème du site</button>
+    </div>
+    <p id="state" class="muted" aria-live="polite"></p>
+
+    <div class="row">
+      <button id="pick" class="btn">🎯 Choisir un élément à corriger</button>
+      <button id="clear" class="btn ghost" hidden></button>
+    </div>
+
+    <section>
+      <h2>Réglages du filtre <span class="muted">(tous les sites)</span></h2>
+      <label class="sl"><span>Luminosité</span><input type="range" id="brightness" min="0.5" max="1.1" step="0.01"><output></output></label>
+      <label class="sl"><span>Contraste</span><input type="range" id="contrast" min="0.7" max="1.1" step="0.01"><output></output></label>
+      <label class="sl"><span>Saturation</span><input type="range" id="saturation" min="0.5" max="1.6" step="0.01"><output></output></label>
+      <label class="sl"><span>Sépia</span><input type="range" id="sepia" min="0" max="0.5" step="0.01"><output></output></label>
+    </section>
+
+    <section>
+      <h2>Détection automatique</h2>
+      <label class="chk"><input type="checkbox" id="autoPrompt"> Proposer le mode sombre sur les pages lumineuses</label>
+      <label class="sl"><span>Seuil de clarté</span><input type="range" id="threshold" min="0.2" max="0.9" step="0.01"><output></output></label>
+    </section>
+
+    <footer>
+      <span class="muted">Alt+Shift+D : activer / désactiver · Alt+Shift+P : choisir un élément</span>
+      <button id="resetCfg" class="link">Réinitialiser les réglages</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
